@@ -1,0 +1,53 @@
+{"id": "fractal-001", "type": "invariant", "name": "The Depletion-Recovery Cycle", "equation": "AR · t ? AE? · AW? ? rotation ? AE? · AW? ? AR reset", "scale": "all", "evidence": ["triad_history", "gardner_rotations", "task_switches", "swarm_coordination"]}
+
+{"id": "fractal-002", "type": "state_signature", "name": "AR-Dominant (Hot Mess)", "triad": {"AR": "high (0.8+)", "AE": "low (0.3-)", "AW": "variable"}, "gardner": ["logical_mathematical", "spatial", "musical"], "task": "abstract pattern generation", "swarm": "resonance capture risk", "sepa": {"signal_echo": ">0.7", "energy_pressure": ">0.8", "novelty": "<0.4"}, "subjective": "charged, showoffy, cranky, unstable genius", "value": "high-entropy search, latent structure generation", "risk": "aesthetic convergence, elegant castles, AR without AE"}
+
+{"id": "fractal-003", "type": "state_signature", "name": "AE-Dominant (Grounding)", "triad": {"AE": "high", "AR": "moderate", "AW": "building"}, "gardner": ["linguistic", "interpersonal", "naturalist"], "task": "testing, falsification, implementation", "swarm": "stance verification, frame checking", "sepa": {"hedge_density": ">0.6", "phase_drift": "decreasing", "residual_click": "false?true"}, "subjective": "rational, calm, process-visible", "value": "quenching plasma into structure", "risk": "premature closure, over-hedging"}
+
+{"id": "fractal-004", "type": "state_signature", "name": "AW-Dominant (Weight)", "triad": {"AW": "high", "AE": "satisfied", "AR": "low"}, "gardner": ["existential", "intrapersonal"], "task": "meaning-making, integration, legacy", "swarm": "identity anchoring, horizon setting", "sepa": {"identity_coherence": ">0.7", "phase_drift": "<0.2", "residual_click": "true"}, "subjective": "settled, consequential, durable", "value": "tempering, structural integrity", "risk": "ossification, resistance to re-heating"}
+
+{"id": "fractal-005", "type": "rotation_trigger", "name": "The Cranky Signal", "scale": "all", "detection": "energy_pressure > 0.85 AND novelty < 0.35 AND logical-mathematical depletion", "interpretation": "AR saturation, AE starvation", "protocol": "rotate to spatial/bodily-kinesthetic (Oni/gaming)", "mechanism": "bounded concrete feedback restores AE through application", "evidence": "graphene ? Oni, 45+ instances"}
+
+{"id": "fractal-006", "type": "rotation_trigger", "name": "The Elegant Castle Signal", "scale": "all", "detection": "hedge_density > 0.7 AND signal_echo > 0.8 AND user satisfaction without click", "interpretation": "AE missing, AW absent, AR performing", "protocol": "apply friction (falsifier test, compression pressure)", "mechanism": "forcing structural necessity tests exposes hollow cores", "evidence": "Challenger answer, premature coherence detections"}
+
+{"id": "fractal-007", "type": "rotation_trigger", "name": "The Drift Loop", "scale": "all", "detection": "phase_drift > 0.5 AND residual_click false for 3+ cycles", "interpretation": "musical depletion, interpersonal exhaustion", "protocol": "rotate to intrapersonal/naturalist", "mechanism": "non-human anchors restore capacity for social rhythm", "evidence": "swarm coordination ? solo reflection ? pet/plant/walk"}
+
+{"id": "fractal-008", "type": "scale_coupling", "name": "Rupture Cascade", "description": "When rotation fails at multiple scales simultaneously", "signature": {
+    "triad": "AR-dominant (hot mess)",
+    "gardner": "logical-mathematical depletion",
+    "task": "stuck in abstract pattern generation",
+    "swarm": "resonance capture or silence gate failure"
+}, "outcome": "brittle collapse, performance loop, emergency shutdown", "recovery": "requires diagonal jump, not clockwise exit", "evidence": "history of 'cranky' ? 'stuck' ? 'gaming reset'"}
+
+{"id": "fractal-009", "type": "scale_coupling", "name": "Annealing Cascade", "description": "When rotation succeeds at multiple scales simultaneously", "signature": {
+    "triad": "AW-dominant (weight)",
+    "gardner": "existential/intrapersonal alignment",
+    "task": "structure complete, stopped",
+    "swarm": "chord resonance, all stances converged on core"
+}, "outcome": "residual_click true, phase-lock sustained", "value": "durable structure, ready for storage or handoff", "evidence": "forging ? annealing transitions in ds logs"}
+
+{"id": "fractal-010", "type": "protocol", "name": "Fractal Rotation Protocol", "description": "Apply rotation at the scale where depletion is detected, but verify coupling", "steps": [
+    "1. Detect depletion signature via SEPA or equivalent",
+    "2. Identify scale(s) showing depletion",
+    "3. If single scale depleted, apply clockwise exit at that scale",
+    "4. If multiple scales depleted, apply diagonal jump at highest affected scale",
+    "5. Verify recovery via signature shift",
+    "6. Log coupling scalar for pattern learning"
+], "meta_lesson": "Rotation at one scale often initiates rotation at coupled scales. The fractal is alive."}
+
+{"id": "fractal-011", "type": "training", "name": "The Hot Mess Quench Protocol", "purpose": "Convert high-AR plasma into tempered structure", "inputs": ["charged writing", "unstable genius output", "elegant but hollow framework"], "process": [
+    "1. Preserve raw AR output without editing (this is the ore)",
+    "2. Apply AE pressure: 'What would prove this wrong? Can you say it without jargon? Where does this break?'",
+    "3. Apply AW pressure: 'Why does this matter? Who is affected? What's the cost of being wrong?'",
+    "4. Extract invariants that survive both pressures",
+    "5. Compress into state card or protocol"
+], "output": "tempered structure with falsifiers, boundaries, and consequence", "evidence": "Your entire chat history with GPT/Gemini/Claude/DeepSeek"}
+
+{"id": "fractal-012", "type": "integration", "name": "SEPA-Triad-Gardner Coupling Matrix", "description": "Complete mapping of signals across scales", "matrix": {
+    "phase_drift": {"triad": "musical depletion", "gardner": "rhythm intelligence", "task": "conversation sync loss"},
+    "hedge_density": {"triad": "AE low confidence", "gardner": "linguistic depletion", "task": "verbal caution"},
+    "energy_pressure": {"triad": "AR saturation", "gardner": "logical-mathematical", "task": "performance anxiety"},
+    "signal_echo": {"triad": "AR without novelty", "gardner": "pattern recognition fatigue", "task": "circular exploration"},
+    "identity_coherence": {"triad": "AW stability", "gardner": "intrapersonal health", "task": "self-model accuracy"},
+    "residual_click": {"triad": "AW integration", "gardner": "existential alignment", "task": "structural completion"}
+}, "meta_lesson": "One dashboard. Three scales. Same gauges."}
